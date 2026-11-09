@@ -9,7 +9,7 @@
 - **Our own tracking:** None. We run no analytics and no servers that collect data.
 - **Advertising:** Banner ads may be shown by Google AdMob, which collects some device data (see section 3).
 - **Data sold:** We do not sell your personal information.
-- **Audience:** Adults 18 and over.
+- **Audience:** Players aged 16 and over.
 
 ## 1. Who we are
 
@@ -60,7 +60,7 @@ We do not sell, rent or share personal information. The only third party that re
 
 ## 7. Children
 
-Illusion Golf is intended for adults aged 18 and over and is not directed at children. We do not knowingly collect personal information from children under 13 (or the equivalent minimum age in your country). If you believe a child has provided personal information through the game, contact us and we will help remove it.
+Illusion Golf is intended for players aged 16 and over and is not directed at children under 16. We do not knowingly collect personal information from anyone under 16. If you believe a child has provided personal information through the game, contact us and we will help remove it.
 
 ## 8. Data retention and security
 
