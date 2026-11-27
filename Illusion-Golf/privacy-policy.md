@@ -1,84 +1,67 @@
 # Illusion Golf – Privacy Policy
 
-**Effective date:** 9 November 2026
+**Effective date:** 25 November 2026
 
-## At a glance
-
-- **Account needed:** No. You never sign in or give us your name or email.
-- **Your game progress:** Saved only on your device. We never receive it.
-- **Our own tracking:** None. We run no analytics and no servers that collect data.
-- **Advertising:** Banner ads may be shown by Google AdMob, which collects some device data (see section 3).
-- **Data sold:** We do not sell your personal information.
-- **Audience:** Players aged 16 and over.
+> **In short:** Illusion Golf does not ask for your name, email or any account. Your game progress stays on your device. The game shows ads through Google AdMob, which may use device information as described below.
 
 ## 1. Who we are
 
-Illusion Golf ("the game") is a mobile puzzle mini-golf game published on Google Play by **Codex A Lab** ("we", "us"), under the app ID `com.codexalab.illusiongolf`. This policy explains what information the game handles, why, and the choices you have. If you have questions, contact us at the email address in section 11.
+Illusion Golf (package `com.codexalab.illusiongolf`) is a mobile game published by CodexaLab ("we", "us"). This policy explains what information is handled when you play the game and how.
 
-## 2. Information stored on your device
+## 2. Information we do not collect
 
-To remember your progress, the game saves a small file in its private storage on your device. It contains:
+We do not ask for, collect or store your name, email address, phone number, contacts, photos, precise location or any account details. The game has no sign-in and no chat.
 
-- levels completed, stars earned and best shot counts;
-- coins earned and hints used;
-- settings such as music and sound volume, camera sensitivity, vibration and display options;
-- simple play statistics, such as total shots and play time.
+## 3. Information stored on your device
 
-This file is not sent to us or to anyone else, and it is not included in Android cloud backups. You can erase it at any time with **Settings → Reset Progress** in the game, or by uninstalling the game.
+Your game progress (levels completed, stars, coins, gems, unlocked balls, missions and settings) is saved only in the game's private storage on your device. We do not receive or upload this data. Uninstalling the game or clearing its data deletes it permanently.
 
-## 3. Advertising (Google AdMob)
+## 4. Advertising (Google AdMob)
 
-The game includes the Google Mobile Ads SDK so that it can show banner ads on the main menu and gameplay screens. When ads are shown, Google, acting as the ad provider, may collect and process:
+The game is free and shows banner ads and optional rewarded ads (for example, "watch an ad for a reward"). Ads are provided by Google AdMob. To show and measure ads, Google may collect and process:
 
-- your device's **advertising ID**;
-- device and app information, such as device model, operating system version, language and app version;
-- your **IP address**, which can indicate your approximate location;
-- ad interactions, such as ads viewed and tapped, plus diagnostic and performance data.
+- Your device's advertising ID and other device identifiers
+- IP address and approximate (coarse) location derived from it
+- Device and app information, such as model, OS version and language
+- Ad interactions, such as views and taps
 
-Google uses this information to deliver and measure ads, to prevent fraud and abuse, and, where you have allowed it, to show personalised ads. We do not receive this information in a form that identifies you. Google's handling is described in the [Google Privacy Policy](https://policies.google.com/privacy) and in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
+Google uses this information under its own policies. Learn more in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
-### Your choices
+## 5. Your consent and choices
 
-- **Consent (EEA, UK and Switzerland):** before ads load, the game shows Google's consent message so you can choose how your data is used for ads. You can change your choice at any time in **Settings → Privacy choices**.
-- **Personalised ads on any device:** on Android, open **Settings → Google → Ads** (or **Settings → Privacy → Ads**) to delete or reset your advertising ID, or to opt out of personalised ads.
+- If you are in the European Economic Area, the UK or Switzerland, the game shows Google's consent form before personalised ads are used. You can change your choice at any time from **Settings → Privacy options** in the game.
+- You can reset or delete your advertising ID, or opt out of ad personalisation, in your Android settings (Settings → Google → Ads / Privacy → Ads).
+- Rewarded ads are always optional. You choose when to watch one.
 
-## 4. Device permissions
+## 6. Google Play services
 
-- **Internet and network state:** to load ads. The game itself plays fully offline.
-- **Advertising ID (`AD_ID`):** used only by Google AdMob, as described in section 3.
-- **Vibration:** for short haptic feedback when you putt and sink the ball. You can turn this off in Settings.
+The game uses Google Play's In-App Review and In-App Update features so you can rate the game or install updates without leaving it. These are handled by Google Play under the Google Privacy Policy; we do not receive your personal information from them.
 
-The game does not ask for access to your camera, microphone, location, contacts, photos or files.
+## 7. Permissions
 
-## 5. Information we do not collect
+- **Internet / network access**: to load ads and check for updates.
+- **Vibration**: for haptic feedback during play. You can turn it off in Settings.
 
-We do not collect your name, email address, phone number, precise location, contacts, photos or any other personal information. The game has no accounts, chat, social features or in-app purchases, and it contains no analytics or tracking tools of our own.
+## 8. Children's privacy
 
-## 6. Sharing and selling
+Illusion Golf is intended for a general audience aged 13 and over and is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us and we will help remove it.
 
-We do not sell, rent or share personal information. The only third party that receives data from the game is Google, through AdMob, as described in section 3.
+## 9. Data security and retention
 
-## 7. Children
+Because we do not collect personal data on our own servers, we hold nothing about you to retain or delete. Data processed by Google for ads is kept according to Google's policies.
 
-Illusion Golf is intended for players aged 16 and over and is not directed at children under 16. We do not knowingly collect personal information from anyone under 16. If you believe a child has provided personal information through the game, contact us and we will help remove it.
+## 10. Your rights
 
-## 8. Data retention and security
+Depending on where you live (for example under GDPR or CCPA), you may have rights to access, correct or delete personal data and to object to its processing. For ad data, use the options in section 5 or contact Google directly. You can also contact us with any question.
 
-Game progress stays on your device until you reset it or uninstall the game. Data collected by Google for advertising is kept according to Google's own retention policies. Communication between the ad SDK and Google's servers is encrypted in transit.
+## 11. Changes to this policy
 
-## 9. Your rights
+We may update this policy from time to time. Changes will be posted on this page with a new effective date.
 
-Depending on where you live, for example under the GDPR in Europe or the CCPA/CPRA in California, you may have the right to access, correct or delete your personal data, to object to or restrict its processing, and to withdraw consent. Because we do not hold personal data about you on our side, the quickest way to manage advertising data is through the controls in section 3. If you contact us with a request, we will answer within 30 days and help you reach Google where needed.
+## 12. Contact us
 
-## 10. Changes to this policy
-
-If the game changes how it handles information, we will update this page and its effective date. Significant changes will also be noted in the game's Google Play release notes.
-
-## 11. Contact us
-
-**Codex A Lab**, the developer of Illusion Golf
-Email: **abhi.nigoskar17@gmail.com**
+If you have questions about this Privacy Policy, email us at [abhi.nigoskar17@gmail.com](mailto:abhi.nigoskar17@gmail.com).
 
 ---
 
-© 2026 Codex A Lab · Illusion Golf
+© 2026 CodexaLab · Illusion Golf
